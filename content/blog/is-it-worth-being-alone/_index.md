@@ -8,6 +8,7 @@ There Is the Pandemic were Loneliness is the only problem and it's been increasi
 *I'm here to talk about "Being Alone" And You don't Have to categorise it as "Loneliness" Because Both of the words are different and it has it's Different Meanings.*
 
 ![Wanderer](wanderer.jpg)
+```Source: Wanderer Above the Sea of Fog (Der Wanderer über dem Nebelmeer), a famous Romantic oil painting by German artist Caspar David Friedrich (c. 1817–1818)```
 
 For Your Understanding,
 **Being Alone**: Physical State of being by "Yourself"
