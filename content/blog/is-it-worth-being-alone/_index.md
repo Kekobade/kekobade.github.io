@@ -1,6 +1,7 @@
 ---
 title: "Is it worth Being alone?"
 date: 2026-11-11
+cover: "wanderer.jpg"
 ---
 
 There Is the Pandemic were Loneliness is the only problem and it's been increasing day to day. Due to this, People are taking their lives. People Are starving for a good Social Life and don't want to be lonely everywhere. 
