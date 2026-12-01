@@ -59,12 +59,7 @@ title = "\u007B\u007B EK9NO? \u007D\u007D "
   src = "stickers/simba-button.gif"
   url = "https://simba.qzz.io"
   alt = "simba"
-
-[[params.friends]]
-  src = "stickers/bys-button.gif"
-  url = "https://bys-exe.github.io"
-  alt = "bys"
-
+  
 [[params.friends]]
   src = "stickers/taruncodes-button.gif"
   url = "https://tarun.is-a.dev"
