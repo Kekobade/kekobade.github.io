@@ -6,7 +6,7 @@ date: 2026-11-11
 There Is the Pandemic were Loneliness is the only problem and it's been increasing day to day. Due to this, People are taking their lives. People Are starving for a good Social Life and don't want to be lonely everywhere. 
 *I'm here to talk about "Being Alone" And You don't Have to categorise it as "Loneliness" Because Both of the words are different and it has it's Different Meanings.*
 
-![[wanderer.jpg]]
+![Wanderer](wanderer.jpg)
 
 For Your Understanding,
 **Being Alone**: Physical State of being by "Yourself"
