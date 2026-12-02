@@ -65,6 +65,11 @@ title = "\u007B\u007B EK9NO? \u007D\u007D "
   url = "https://tarun.is-a.dev"
   alt = "taruncodes"
 
+[[params.friends]]
+  src = "stickers/bys-button.gif"
+  url = "https://bys-exe.github.io"
+  alt = "bys"
+
   [[params.footerStickers]]
   src = "stickers/github.gif"
   url = "https://github.com/kekobade"
