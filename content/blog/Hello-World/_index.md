@@ -2,8 +2,6 @@
 title: "Hello World!"
 date: 2026-09-01
 description: "My first post, made to test the blog."
-tags: ["hello", "test"]
-cover: "cover.png"
 ---
 
 Hello! This is my first post.
