@@ -1,4 +1,8 @@
-[Uploading Untitled 3.md…]()
+---
+title: "What's the Real Worth of Learning And How can it be possible in our life?"
+date: 2026-12-07
+---
+
 Somehow there is something that you want to learn but there are lots of reasons that you can't like you don't have enough money, your living in a middle class family and you have responsibilities to handle that type of stuff, you just been grounded because you didn't get good grades on your academics.
 
 ![[ghost.jpg]]
@@ -21,4 +25,3 @@ Just giving a context about myself, As I don't really love IRL much, I have spen
 But the stage were I went was really great, what stage in talking about? It's the stage of being alone and learning in the internet. I did learn much, like programming, hacking devices, drawing/sketching stuff, philosophy, psychology, and way more stuff. I really love to do that stuff and it all improved by that stage. The only thing I had is the internet and I had the access to whatever stuff I wanted to learn. I didn't Spend any money But I did spend on one which is from my father's money for learning was about web development and it was a bad decision. I didn't take time on researching stuff. But eventually I was convinced by that one guy who changed my life entirely and change my view of being in the internet. That's were I really got into OPSEC (please don't mind that about that freaking meme of OPSEC xD, terrifies me allot xD).
 
 That's it, i hope you get the real worth of learning, i didn't add enough information but i truly wanted to complete this. It's typically a part-1 Blog and i will be soon releasing the 2nd blog while i take actions in life and i will take actions on making my social skills improve.
-
