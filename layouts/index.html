@@ -1,12 +1,12 @@
 {{ define "main" }}{{ .Content }}
-{{ $posts := where site.RegularPages "Section" "blogs" }}
-{{ if not $posts }}{{ $posts = where site.RegularPages "Section" "blog" }}{{ end }}
 <h2>Latest blogposts</h2>
 <ul class="posts">
-{{ range first (site.Params.postsOnHome | default 5) $posts }}
+{{ with site.GetPage "/blogs" }}
+{{ range first 3 .Pages }}
 <li><a href="{{ .RelPermalink }}">[{{ .Date.Format "2006-01-02" }}] - {{ .Title }}</a></li>
 {{ else }}
 <li>nothing here yet</li>
+{{ end }}
 {{ end }}
 </ul>
 <h2>Friends</h2>
