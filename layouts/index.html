@@ -1,7 +1,7 @@
 {{ define "main" }}{{ .Content }}
 <h2>Latest blogposts</h2>
 <ul class="posts">
-{{ range site.Data.latest-blog }}
+{{ range site.Data.latest }}
  <li><a href="{{ .url | relURL }}">[{{ .date }}] - {{ .title }}</a></li>
 {{ else }}
 <li>nothing here yet</li>
