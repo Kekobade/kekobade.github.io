@@ -1,12 +1,10 @@
 {{ define "main" }}{{ .Content }}
 <h2>Latest blogposts</h2>
 <ul class="posts">
-{{ with site.GetPage "/blogs" }}
-{{ range first 3 .Pages }}
-<li><a href="{{ .RelPermalink }}">[{{ .Date.Format "2006-01-02" }}] - {{ .Title }}</a></li>
+{{ range site.Data.latest-blog }}
+ <li><a href="{{ .url | relURL }}">[{{ .date }}] - {{ .title }}</a></li>
 {{ else }}
 <li>nothing here yet</li>
-{{ end }}
 {{ end }}
 </ul>
 <h2>Friends</h2>
