@@ -7,8 +7,8 @@ Somehow there is something that you want to learn but there are lots of reasons 
 
 ![ghost](ghost.jpg)
 
-```SOURCE: https://github.com/namishh/crystal/blob/main/home/images/walls/ghost.jpg
-```
+<code> SOURCE: https://github.com/namishh/crystal/blob/main/home/images/walls/ghost.jpg </code>
+
 There are lots of reasons that you do not have the capability to learn. In other ways, sometimes people would estimate themselves into the compitition specially for those who are JEEfying it. Ik that people want to learn faster but it's not that much worth for what you truly wanted to learn with your own love.
 
 But the main thing that usually comes in our mind is that,
