@@ -5,7 +5,7 @@ date: 2026-12-07
 
 Somehow there is something that you want to learn but there are lots of reasons that you can't like you don't have enough money, your living in a middle class family and you have responsibilities to handle that type of stuff, you just been grounded because you didn't get good grades on your academics.
 
-![[ghost.jpg]]
+![ghost](ghost.jpg)
 
 ```SOURCE: https://github.com/namishh/crystal/blob/main/home/images/walls/ghost.jpg
 ```
